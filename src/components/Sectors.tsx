@@ -1,4 +1,11 @@
-import { Building2, Factory, Briefcase, GraduationCap, Home, Compass } from "lucide-react";
+import {
+  Building2,
+  Factory,
+  Briefcase,
+  GraduationCap,
+  Home,
+  Compass,
+} from "lucide-react";
 
 // ─── Data ────────────────────────────────────────────────────────────────────
 
@@ -54,9 +61,7 @@ export default function Sectors() {
   return (
     <section className="w-full bg-white py-20 md:py-28 border-t border-gray-100 select-none">
       <div className="max-w-7xl mx-auto px-6 md:px-12">
-
         <div className="flex flex-col lg:flex-row items-start gap-12 lg:gap-16">
-
           {/* ════ LEFT COLUMN ════ */}
           <div className="w-full lg:w-[40%] flex flex-col items-start lg:sticky lg:top-28 self-start">
             {/* Pill badge */}
@@ -73,7 +78,10 @@ export default function Sectors() {
 
             {/* Description */}
             <p className="text-[15px] text-gray-500 leading-relaxed max-w-md">
-              Reliable, expert, and institutionally backed engineering solutions. We bring domain specialization across all infrastructure types to ensure your projects are delivered successfully.
+              Reliable, expert, and institutionally backed engineering
+              solutions. We bring domain specialization across all
+              infrastructure types to ensure your projects are delivered
+              successfully.
             </p>
           </div>
 
@@ -84,9 +92,9 @@ export default function Sectors() {
               return (
                 <div
                   key={sector.id}
-                  className="flex flex-col gap-4 p-6 md:p-8 bg-white border border-gray-100 rounded-2xl
-                             shadow-[0_2px_12px_rgba(0,0,0,0.02)] hover:shadow-[0_4px_16px_rgba(0,0,0,0.04)]
-                             transition-all duration-300"
+                  className="flex flex-col gap-4 p-6 md:p-8 bg-white border border-black/10 rounded-2xl
+                              
+                             "
                 >
                   {/* Top: Icon + Title */}
                   <div className="flex items-center gap-4">
@@ -106,9 +114,7 @@ export default function Sectors() {
               );
             })}
           </div>
-
         </div>
-
       </div>
     </section>
   );

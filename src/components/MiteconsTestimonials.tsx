@@ -91,13 +91,7 @@ function TestimonialCard({ t }: { t: Testimonial }) {
       {/* Author Info */}
       <div className="flex items-center gap-3 pl-2">
         <div className="relative w-[46px] h-[46px] rounded-3xl overflow-hidden shrink-0">
-          <Image
-            src={t.image}
-            alt={t.author}
-            fill
-            className="object-cover"
-            
-          />
+          <Image src={t.image} alt={t.author} fill className="object-cover" />
         </div>
         <div>
           <p className="font-sans text-base font-semibold text-[#1A1A1A] m-0 leading-[1.3]">
@@ -136,23 +130,16 @@ export default function MiteconsTestimonials() {
       <section className="w-full bg-white py-20 md:py-28  overflow-hidden">
         {/* ── Header ── */}
         <div className="max-w-7xl mx-auto mb-14 px-6 md:px-12 text-center">
-          <div className="inline-flex items-center gap-1.5 text-[#0D7A6F] mb-3.5">
-            <svg
-              className="w-[15px] h-[15px] fill-current"
-              viewBox="0 0 24 24"
-            >
-              <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z" />
-            </svg>
+          <div className="inline-flex items-center gap-1.5 text-black mb-3.5 border border-dashed border-black/30 p-2 rounded-lg">
             <span className="text-[13.5px] font-semibold tracking-[0.04em] font-sans">
-              Real Stories
+              Client Testimonials
             </span>
           </div>
 
           <h2 className="text-[clamp(30px,4vw,46px)] font-medium text-[#111111] leading-[1.12] tracking-[-0.03em] m-0 font-sans">
             Feedback That Matters
             <br />
-            From the People We{" "}
-            <em className="font-serif font-light italic">Support</em>
+            From the People We Support
           </h2>
         </div>
 
