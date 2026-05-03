@@ -7,7 +7,6 @@ const STATS = [
   { value: "~10", label: "Years of Active Consultancy" },
   { value: "50+", label: "Projects Delivered" },
   { value: "4+", label: "Engineering Disciplines" },
-  { value: "30+", label: "Engineering Disciplines" },
 ];
 
 const LOGOS: { id: number; name: string }[] = [
@@ -74,33 +73,27 @@ export default function WhyMitecons() {
     <section className="w-full bg-white border-t border-gray-100">
       {/* ── Two-column main body ── */}
       <div className="max-w-7xl mx-auto px-6 md:px-12">
-        <div className="flex flex-col lg:flex-row min-h-[520px]">
+        <div className="flex flex-col lg:flex-row">
           {/* ════ LEFT COLUMN ════ */}
           <div
-            className="w-full lg:w-[300px] shrink-0 flex flex-col justify-between
-                          py-16 md:py-24 lg:pr-12"
+            className="w-full lg:w-[300px] shrink-0 flex flex-col justify-between 
+                          py-10 md:py-14 lg:pr-12"
           >
             {/* Top: dashed badge */}
             <div>
-              <span
-                className="inline-block px-4 py-2 text-[13px] font-normal text-gray-700 tracking-wide"
-                style={{
-                  border: "1.5px dashed #d1d5db",
-                  borderRadius: "4px",
-                }}
-              >
-                Our Approach
+              <span className="inline-block px-4 py-2 text-[13px] font-normal text-gray-700 tracking-wide border border-dashed border-black/30 rounded-md">
+                About MiteCons
               </span>
             </div>
 
             {/* Bottom: large overlapping avatars + trust text */}
-            <div className="flex items-center gap-4 mt-auto pt-16">
+            <div className="flex items-center gap-4 mt-auto pt-8">
               {/* Overlapping avatar circles — larger (72px) */}
               <div className="flex items-center shrink-0">
                 {AVATARS.map((src, i) => (
                   <div
                     key={i}
-                    className="relative w-9 h-9 rounded-full border-2 border-white overflow-hidden shadow-md"
+                    className="relative w-9 h-9 rounded-full border-1 border-white overflow-hidden shadow-md"
                     style={{
                       marginLeft: i === 0 ? 0 : "-10px",
                       zIndex: AVATARS.length - i,
@@ -119,19 +112,20 @@ export default function WhyMitecons() {
 
               {/* Trust copy — right of avatars */}
               <p className="text-[15px] text-gray-500 leading-snug font-normal ">
-               Recognised by
+                Recognised by
               </p>
             </div>
           </div>
 
           {/* ════ RIGHT COLUMN ════ */}
-          <div className="flex-1 flex flex-col justify-between py-16 md:py-24 lg:pl-14">
+          <div className="flex-1 flex flex-col justify-between py-10 md:py-14 lg:pl-14">
             {/* Editorial headline — last clause fades to gray */}
-            <h2 className="text-[28px] md:text-[36px] lg:text-[30px] font-medium text-black leading-[1.2] tracking-[-0.025em] mb-14">
-              We believe in creating meaningful progress through clarity,
-              strategy, and intentional coaching. Our mission is to help
-              individuals grow with purpose, guided by proven frameworks and
-              practical actions that lead to lasting results.
+            <h2 className="text-[28px] md:text-[36px] lg:text-[30px] font-medium text-black leading-[1.2] tracking-[-0.025em] mb-8">
+              MITECONS is the official engineering consultancy division of
+              Mangalore Institute of Technology & Engineering one of Karnataka's
+              most respected technical institutions. We bring together faculty
+              expertise, institutional credibility, and real-world project
+              experience to deliver consultancy that stands the test of time.
             </h2>
 
             {/* Stats row — full width with vertical dividers */}
@@ -139,12 +133,12 @@ export default function WhyMitecons() {
               {STATS.map(({ value, label }, i) => (
                 <div
                   key={i}
-                  className="group flex flex-col gap-1 flex-1 pl-5 border-l-2 border-gray-200
-                             transition-all duration-300 hover:-translate-y-0.5 cursor-default"
+                  className="group flex flex-col gap-1 flex-1 pl-5 border-l border-gray-200
+                             "
                 >
                   <span
                     className="text-[32px] md:text-[40px] font-semibold text-[#0a0a0a] leading-none tracking-[-0.04em]
-                               group-hover:text-gray-500 transition-colors duration-300"
+                               "
                   >
                     {value}
                   </span>
@@ -159,19 +153,19 @@ export default function WhyMitecons() {
       </div>
 
       {/* ── Full-width logo strip ── */}
-      <div className="max-w-7xl mx-auto px-6 md:px-12 pb-16 md:pb-24">
-        <div className="grid grid-cols-2 md:grid-cols-4 border border-gray-200 rounded-xl overflow-hidden">
+      <div className="max-w-7xl mx-auto px-6 md:px-12 pb-10 md:pb-14">
+        <div className="grid grid-cols-2 md:grid-cols-4 border border-black/15 rounded-xl overflow-hidden">
           {LOGOS.map((logo, i) => (
             <div
               key={logo.id}
               className={[
                 "flex items-center justify-center gap-2.5 px-8 py-7",
-                "text-gray-400 hover:text-gray-600 transition-colors duration-300 cursor-pointer",
-                i < LOGOS.length - 1 ? "border-r border-gray-200" : "",
+                "text-black/60 hover:text-gray-600 transition-colors duration-300 cursor-pointer",
+                i < LOGOS.length - 1 ? "border-r border-black/15" : "",
               ].join(" ")}
             >
               <LogoMark id={logo.id} />
-              <span className="text-[14px] font-semibold tracking-tight whitespace-nowrap">
+              <span className="text-[14px] font-semibold tracking-tight ">
                 {logo.name}
               </span>
             </div>
