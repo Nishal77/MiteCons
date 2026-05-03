@@ -34,7 +34,7 @@ const STATS: Stat[] = [
 export default function StatsBar() {
   return (
     <section className="w-full bg-[#D46724] overflow-hidden border-b border-black/20">
-      <div className="max-w-7xl mx-auto px-6 md:px-6">
+      <div className="max-w-7xl mx-auto px-6 md:px-12">
         {/* Wrapping all stats */}
         <div
           className="grid grid-cols-2 lg:grid-cols-4 overflow-hidden"
@@ -43,8 +43,11 @@ export default function StatsBar() {
             <div
               key={i}
               className={[
-                // base card styles
-                "group relative flex flex-col justify-center gap-1.5 px-8 py-10",
+                // outer padding alignment
+                i === 0 ? "pl-0 pr-8 py-10" :
+                i === 1 ? "px-6 py-10" :
+                i === 2 ? "px-6 py-10" :
+                "pl-8 pr-0 py-10",
                 // right divider for all except last in each row
                 i < STATS.length - 1 ? "border-r border-black/20" : "",
                 // bottom divider for top row on mobile (2-col)

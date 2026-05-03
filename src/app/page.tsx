@@ -1,38 +1,31 @@
 import Navbar from "@/components/Navbar";
 import Hero from "@/components/Hero";
 import WhatWeDeliver from "@/components/WhatWeDeliver";
+import Sectors from "@/components/Sectors";
 import StatsBar from "@/components/StatsBar";
 import MiteconsAdvantage from "@/components/MiteconsAdvantage";
-import Services from "@/components/Services";
-import ImpactNumbers from "@/components/ImpactNumbers";
 import WhyMitecons from "@/components/WhyMitecons";
-import Process from "@/components/Process";
-import Projects from "@/components/Projects";
-import Team from "@/components/Team";
-import Testimonials from "@/components/Testimonials";
-import Internships from "@/components/Internships";
-import CTA from "@/components/CTA";
+import Methodology from "@/components/Methodology";
+import Portfolio from "@/components/Portfolio";
+import MiteconsTestimonials from "@/components/MiteconsTestimonials";
+import ContactForm from "@/components/ContactForm";
 import Footer from "@/components/Footer";
 
 export default function Home() {
   return (
-    <main className="relative w-full overflow-hidden font-sans bg-[#F8F9FA]">
+    <main className="relative w-full overflow-x-clip font-sans bg-[#F8F9FA]">
       <Navbar />
       <Hero />
       <WhyMitecons />
 
       <WhatWeDeliver />
+      <Sectors />
       <StatsBar />
       <MiteconsAdvantage />
-      <Services />
-      <ImpactNumbers />
-
-      <Process />
-      <Projects />
-      <Team />
-      <Testimonials />
-      <Internships />
-      <CTA />
+      <Methodology />
+      <Portfolio />
+      <MiteconsTestimonials />
+      <ContactForm />
       <Footer />
     </main>
   );

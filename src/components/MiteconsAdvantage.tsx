@@ -1,4 +1,11 @@
-import { Shield, Award, Users, BookOpen, CheckCircle, Lightbulb } from "lucide-react";
+import {
+  Shield,
+  Award,
+  Users,
+  BookOpen,
+  CheckCircle,
+  Lightbulb,
+} from "lucide-react";
 
 // ─── Data ────────────────────────────────────────────────────────────────────
 
@@ -54,14 +61,13 @@ export default function MiteconsAdvantage() {
   return (
     <section className="w-full bg-[#D46724] py-20 md:py-28">
       <div className="max-w-7xl mx-auto px-6 md:px-12">
-
         {/* ── Centered Header ── */}
         <div className="flex flex-col items-center text-center mb-16 md:mb-20">
           <span className="text-[13px] font-normal text-black tracking-wide mb-4 border border-dashed border-black/30 p-2 rounded-lg bg-[#D46724]">
             The MITECONS Advantage
           </span>
-          <h2 className="text-[32px] md:text-[44px] font-medium text-black leading-[1.15] tracking-[-0.03em] max-w-[620px]">
-            Six reasons Karnataka trusts MITECONS over the rest
+          <h2 className="text-[32px] md:text-[44px] font-medium text-black leading-[1.15] tracking-[-0.03em] max-w-[730px]">
+            Why government bodies and private developers choose MITECONS
           </h2>
         </div>
 
@@ -73,8 +79,16 @@ export default function MiteconsAdvantage() {
               <div
                 key={i}
                 className={[
-                  "flex flex-col gap-4 p-7 md:p-10 bg-white",
-                  "border-gray-100",
+                  "flex flex-col gap-4 p-7 md:py-10 bg-[#D46724]",
+                  // eliminate outer padding on tablet (2 col)
+                  i % 2 === 0 ? "md:pl-0 md:pr-10" : "md:pl-10 md:pr-0",
+                  // eliminate outer padding on desktop (3 col)
+                  i % 3 === 0
+                    ? "lg:pl-0 lg:pr-10"
+                    : i % 3 === 1
+                      ? "lg:px-10"
+                      : "lg:pl-10 lg:pr-0",
+                  "border-black/20",
                   // Mobile (1 col)
                   i < 5 ? "border-b" : "",
                   // Tablet (2 col)
@@ -94,13 +108,13 @@ export default function MiteconsAdvantage() {
 
                 {/* Content */}
                 <div className="flex flex-col gap-2">
-                  <h3 className="text-[17px] md:text-[19px] font-bold text-black leading-snug tracking-[-0.02em]">
+                  <h3 className="text-[17px] md:text-[19px] font-medium text-black leading-snug tracking-[-0.02em]">
                     {reason.title}
                   </h3>
-                  <span className="text-[11.5px] font-medium text-[#D46724] tracking-wide bg-orange-50 border border-orange-100 rounded px-2.5 py-1 w-fit mb-1 leading-none">
+                  <span className="text-[11.5px] font-medium text-black tracking-wide bg-orange-50 border border-orange-100 rounded px-2.5 py-1 w-fit mb-1 leading-none">
                     {reason.badge}
                   </span>
-                  <p className="text-[13px] text-gray-500 leading-relaxed font-normal">
+                  <p className="text-[13px] text-black leading-relaxed font-normal">
                     {reason.desc}
                   </p>
                 </div>
@@ -108,7 +122,6 @@ export default function MiteconsAdvantage() {
             );
           })}
         </div>
-
       </div>
     </section>
   );

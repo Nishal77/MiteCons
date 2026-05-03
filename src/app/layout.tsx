@@ -22,8 +22,9 @@ export default function RootLayout({
     <html
       lang="en"
       className={`${inter.variable} h-full antialiased`}
+      suppressHydrationWarning
     >
-      <body className="min-h-full flex flex-col font-sans relative">
+      <body className="min-h-full flex flex-col font-sans relative" suppressHydrationWarning>
 
         <main className="flex-1">{children}</main>
       </body>
